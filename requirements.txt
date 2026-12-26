@@ -1,1 +1,15 @@
-camel-tools==1.6.0
+camel-tools==1.6.0 --no-deps
+cachetools>=6.0.0
+dill>=0.4.0
+docopt
+editdistance
+emoji>=2.0.0
+future
+muddler
+numpy>=2.0.0
+pyrsistent
+regex
+requests
+six
+tabulate
+tqdm
