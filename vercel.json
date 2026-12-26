@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "pip install -r requirements.txt && camel_data -i morphology-db-msa-r13",
+  "functions": {
+    "api/analyze.py": {
+      "maxDuration": 60
+    }
+  }
+}
