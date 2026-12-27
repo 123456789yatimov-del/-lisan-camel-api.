@@ -1,6 +1,11 @@
 import json
+import os
 import re
+from pathlib import Path
 from http.server import BaseHTTPRequestHandler
+
+# Vercel's function filesystem is read-only. Keep CAMeL data in the deployed bundle.
+os.environ.setdefault("CAMELTOOLS_DATA", str(Path(__file__).resolve().parent.parent / "camel_tools_data"))
 
 from camel_tools.morphology.analyzer import Analyzer
 from camel_tools.morphology.database import MorphologyDB
