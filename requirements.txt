@@ -10,6 +10,10 @@ numpy>=2.0.0
 pyrsistent
 regex
 requests
+urllib3
+certifi
+charset-normalizer
+idna
 six
 tabulate
 tqdm
