@@ -4,7 +4,8 @@ import re
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler
 
-# Vercel's function filesystem is read-only. Keep CAMeL data in the deployed bundle.
+# Vercel's function filesystem is read-only except /tmp. CAMeL Tools creates its default n# directory during import, so redirect HOME before importing the package.
+os.environ["HOME"] = "/tmp"
 os.environ.setdefault("CAMELTOOLS_DATA", str(Path(__file__).resolve().parent.parent / "camel_tools_data"))
 
 from camel_tools.morphology.analyzer import Analyzer
